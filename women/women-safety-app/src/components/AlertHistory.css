@@ -1,0 +1,75 @@
+/* 🔔 Container Setup */
+.alert-container {
+  padding: 20px;
+}
+
+/* 🧱 Responsive Card Grid */
+.alert-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* 📦 Alert Card Design */
+.alert-card {
+  background-color: #ffffff;
+  border: 1px solid #f6f7f8;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+/* 🪄 Hover Lift */
+.alert-card:hover {
+  transform: translateY(-4px);
+}
+
+/* 📝 Header Styling */
+.alert-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  color: #374151;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* ⚠️ Icon Styling */
+.alert-icon {
+  font-size: 1.5rem;
+}
+
+/* 📄 Text Styling */
+.alert-card-body p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  color: #4b2727;
+  word-wrap: break-word;
+}
+
+/* 🖼️ Image Styling */
+.alert-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 12px;
+  object-fit: cover;
+  max-height: 200px;
+}
+.alert-history-container { padding: 1rem; }
+.alert-list { list-style: none; padding: 0; }
+.alert-card { background: #fff; border: 1px solid #ddd; padding: 1rem; margin-bottom: 1rem; border-radius: 8px; }
+.alert-card-header { font-weight: bold; margin-bottom: 0.5rem; display: flex; align-items: center; }
+.alert-icon { margin-right: 0.5rem; }
+.alert-card-body p { margin: 0.3rem 0; }
+
+/* 🪶 Optional: Responsive Typography */
+@media (max-width: 600px) {
+  .alert-card-body p {
+    font-size: 0.85rem;
+  }
+}

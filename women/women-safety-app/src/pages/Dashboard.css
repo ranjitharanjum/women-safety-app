@@ -1,0 +1,221 @@
+.dashboard-container {
+  padding: 40px 30px;
+  background-color: #f4f9fc;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.welcome-text h1 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.welcome-text p {
+  color: #666;
+  font-size: 1rem;
+}
+
+.user-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  color: #007bff;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.impact-section {
+  margin-top: 50px;
+  padding: 30px;
+  background-color: #fff3f3;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.impact-section h2 {
+  color: #d6006e;
+  margin-bottom: 20px;
+  font-size: 1.7rem;
+}
+
+.impact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.impact-item {
+  flex: 1;
+  min-width: 280px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.impact-item h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.impact-item ul {
+  padding-left: 20px;
+  list-style: disc;
+  color: #555;
+}
+
+.tagline {
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-align: center;
+  color: #444;
+}
+
+.fade-in,
+.slide-in,
+.zoom-in {
+  opacity: 0;
+  animation-fill-mode: forwards;
+}
+
+.fade-in {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.slide-in {
+  transform: translateX(-20px);
+  animation: slideInLeft 0.6s ease-out forwards;
+}
+
+.zoom-in {
+  transform: scale(0.9);
+  animation: zoomIn 0.8s ease-out forwards;
+}
+
+.delay-1 {
+  animation-delay: 0.2s;
+}
+.delay-2 {
+  animation-delay: 0.4s;
+}
+.delay-3 {
+  animation-delay: 0.6s;
+}
+.delay-4 {
+  animation-delay: 0.8s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes zoomIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+/* Section Header */
+.impact-section h2 {
+  font-size: 2.2rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  color: #c90076;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Subheaders */
+.impact-item h3 {
+  font-size: 1.6rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+/* List Items with Emojis */
+.impact-item ul li {
+  font-size: 1.9rem;
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 12px;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Emojis */
+.impact-item ul li span {
+  font-size: 1.4rem;
+}
+
+/* Tagline at Bottom */
+.tagline {
+  font-size: 1.4rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  color: #5a2d66;
+  text-align: center;
+  margin-top: 30px;
+}

@@ -1,0 +1,27 @@
+const jwt = require("jsonwebtoken");
+const SECRET = process.env.JWT_SECRET;
+
+const authenticateToken = (req, res, next) => {
+  const authHeader = req.headers["authorization"];
+  if (!authHeader || !authHeader.startsWith("Bearer ")) {
+    return res
+      .status(401)
+      .json({ success: false, message: "Missing or malformed token" });
+  }
+
+  const token = authHeader.split(" ")[1];
+  console.log("Received Token:", token);
+
+  try {
+    const decoded = jwt.verify(token, SECRET);
+    console.log("Decoded Token:", decoded);
+    req.user = decoded;
+    next();
+  } catch (err) {
+    console.error("JWT error:", err.message);
+    return res
+      .status(403)
+      .json({ success: false, message: "Invalid or expired token" });
+  }
+};
+module.exports = authenticateToken;
